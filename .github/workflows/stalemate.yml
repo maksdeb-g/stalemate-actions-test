@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   stalemate:
-    name: Check documentation freshness
+    name: Check documentation freshness (stale)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -22,5 +22,5 @@ jobs:
           core-version: "0.1.1"
           docs-path: docs
           threshold: "0.15"
-          fail-on: never
+          fail-on: stale
           comment: true
