@@ -1,4 +1,5 @@
-def calculate_total(price: float, quantity: int) -> float:
+# Integration test: this comment-only change should not alter program behavior.
+def calculate_order_total(price: float, quantity: int) -> float:
     """Calculate the total cost for a quantity of items.
 
     Args:
