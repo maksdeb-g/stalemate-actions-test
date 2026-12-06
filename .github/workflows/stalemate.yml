@@ -1,0 +1,26 @@
+name: StaleMate Documentation Check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  stalemate:
+    name: Check documentation freshness
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run StaleMate
+        uses: maksdeb-g/stalemate-actions@42b8a57e5e9068fa689bbb4eb7784df564b6ed2a
+        with:
+          core-version: "0.1.1"
+          docs-path: docs
+          threshold: "0.15"
+          fail-on: never
+          comment: true
