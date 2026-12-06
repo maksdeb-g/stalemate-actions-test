@@ -13,6 +13,9 @@ jobs:
     name: Check documentation freshness
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Run StaleMate
         uses: maksdeb-g/stalemate-actions@ad3497e1b0b3fffc940442256e3a50eafe41b585
         with:
