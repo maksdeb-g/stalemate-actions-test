@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run StaleMate
-        uses: maksdeb-g/stalemate-actions@ad3497e1b0b3fffc940442256e3a50eafe41b585
+        uses: maksdeb-g/stalemate-actions@42b8a57e5e9068fa689bbb4eb7784df564b6ed2a
         with:
           core-version: "0.1.1"
           docs-path: docs
