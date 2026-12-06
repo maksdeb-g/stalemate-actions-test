@@ -8,4 +8,5 @@ def calculate_total(price: float, quantity: int) -> float:
     Returns:
         The total cost (price multiplied by quantity).
     """
-    return price * quantity
+    total = price * quantity
+    return total
