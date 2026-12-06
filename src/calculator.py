@@ -1,4 +1,4 @@
-def calculate_total(price: float, quantity: int) -> float:
+def calculate_order_total(price: float, quantity: int) -> float:
     """Calculate the total cost for a quantity of items.
 
     Args:
